@@ -1,0 +1,10 @@
+# Send to Kindle upload config
+
+smtp:
+  host: smtp.gmail.com
+  port: 465
+  user: your_email@gmail.com
+  pass: your_app_password
+
+sender: your_email@gmail.com
+kindle_to: your_name_xxx@kindle.com

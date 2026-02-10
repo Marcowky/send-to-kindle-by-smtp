@@ -1,0 +1,4 @@
+books/
+config.yaml
+.DS_Store
+kindle_books.csv
